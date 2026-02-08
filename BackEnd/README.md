@@ -99,12 +99,7 @@ npm install
 npm run dev
 ```
 
-Create a `.env` file:
-```
-MONGO_URI="mongodb+srv://dviraj21:kaushalshinde@cluster1.phzxljd.mongodb.net/PixelForge?retryWrites=true&w=majority&appName=Cluster1"
-JWT_SECRET='PIXELFORGENEXUS'
-PORT=3001
-```
+
 
 ### 3️⃣ Frontend Setup
 ```
@@ -115,21 +110,9 @@ npm run dev
 
 ---
 
-## 🔑 Test Login Credentials
 
-```
-Admin:
-Email: kaushal@abc.com
-Password: 1234567
 
-Lead:
-Email: kush@abc.com
-Password: 1234567
 
-Developer:
-Email: vijay@abc.com
-Password: 1234567
-```
 
 ---
 
